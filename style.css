@@ -21,8 +21,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
    radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/26px 26px}
 
 /* nav */
-.nav{position:sticky;top:14px;z-index:50;margin-top:14px}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px;padding:0 10px 0 16px;border:1px solid var(--line);border-radius:999px;background:rgba(18,16,42,.72);backdrop-filter:blur(16px)}
+.nav{position:relative;z-index:50;padding-top:14px}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--font);font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
 .brand img{width:38px;height:38px;border-radius:11px;background:#fff;padding:3px}
 .brand span b{font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
