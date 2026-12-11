@@ -38,8 +38,9 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 .menu-btn{display:none;background:none;border:0;color:var(--text);font-size:1.5rem;cursor:pointer;padding:6px 10px}
 
 /* hero: split with phone stack */
-.hero{padding:90px 0 60px}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero{padding:130px 0 120px;text-align:center}
+.hero .lead{margin-inline:auto}
+.hero .cta{justify-content:center}
 .kicker{display:inline-flex;align-items:center;gap:10px;font:600 .82rem var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
 .kicker::before{content:"";width:28px;height:2px;background:var(--grad)}
 h1{font-family:var(--font);font-size:clamp(2.5rem,5.4vw,4.4rem);line-height:1.03;margin:20px 0;letter-spacing:-.035em;font-weight:700}
